@@ -1,7 +1,25 @@
 [
   {
-    "batch": "batch4",
-    "module": "JOLTS_employ_refactor",
+    "batch": "batch9",
+    "module": "gdp_analysis_refactor",
+    "ok": true,
+    "message": "성공"
+  },
+  {
+    "batch": "batch9",
+    "module": "personal_income_refactor",
+    "ok": true,
+    "message": "성공"
+  },
+  {
+    "batch": "batch9",
+    "module": "pce_analysis_refactor",
+    "ok": true,
+    "message": "성공"
+  },
+  {
+    "batch": "batch9",
+    "module": "misc_fred_series_refactor",
     "ok": true,
     "message": "성공"
   }
