@@ -1,7 +1,19 @@
 [
   {
-    "batch": "batch2",
-    "module": "PPI_analysis_refactor",
+    "batch": "batch7",
+    "module": "house_price_refactor",
+    "ok": true,
+    "message": "성공"
+  },
+  {
+    "batch": "batch7",
+    "module": "house_sales_stock_refactor",
+    "ok": true,
+    "message": "성공"
+  },
+  {
+    "batch": "batch7",
+    "module": "realtor_housing_inventory_refactor",
     "ok": true,
     "message": "성공"
   }
